@@ -1,0 +1,16 @@
+project_id = "vblihzkjhkphmgdggpis"
+
+[functions.ai-analyze-resume]
+verify_jwt = false
+
+[functions.ai-cover-letter]
+verify_jwt = false
+
+[functions.ai-resume-builder]
+verify_jwt = false
+
+[functions.ai-learning-plan]
+verify_jwt = false
+
+[functions.ai-chat]
+verify_jwt = false
